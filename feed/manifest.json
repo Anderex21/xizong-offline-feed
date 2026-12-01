@@ -1,0 +1,20 @@
+{
+  "payload": {
+    "product": "西综碎片复习系统",
+    "version": "2.3.0",
+    "publishedAt": "2026-12-01T08:07:51.566Z",
+    "announcement": {
+      "id": "2.3.0-西综离线版已发布",
+      "title": "西综离线版已发布",
+      "message": "离线版已启用。联网时会自动检查更新，更新下载后可立即使用，断网也能继续复习。"
+    },
+    "pack": {
+      "url": "packs/xizong-v2.3.0.xzp",
+      "iv": "gZ3D9K8Xk9mF9SRL",
+      "tag": "PqdT7VYQsw7irvmMT66bnQ",
+      "sha256": "MD1ppWSzPHXzAXFJAlAV-a1At1nKN8cigzCr8pjEEp0",
+      "bytes": 46198096
+    }
+  },
+  "signature": "5ZPbITji4t_OoLwfYkDh83jJndXXO-b21QUzg5vRB6tw1ZwNQj8N50Aqt6-I5iqVAOJBmd3xFeJUBzlFW12KAg"
+}
