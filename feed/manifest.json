@@ -1,20 +1,20 @@
 {
   "payload": {
     "product": "西综碎片复习系统",
-    "version": "2.3.1",
-    "publishedAt": "2026-12-01T08:13:25.194Z",
+    "version": "2.3.2",
+    "publishedAt": "2026-12-01T12:26:37.294Z",
     "announcement": {
-      "id": "2.3.1-离线更新通道已启用",
-      "title": "离线更新通道已启用",
-      "message": "本次更新已启用一键联网检查、签名校验和离线缓存。更新后可继续断网使用。"
+      "id": "2.3.2-在线分享版已启用",
+      "title": "在线分享版已启用",
+      "message": "现在可以直接用分享链接在浏览器学习，进度仍保存在各自设备；版本更新和公告会自动同步。"
     },
     "pack": {
-      "url": "packs/xizong-v2.3.1.xzp",
-      "iv": "XpVZ7Qgiq9RM7bli",
-      "tag": "afAvzJIANXnsPHwO2VXKrA",
-      "sha256": "DIoEaPmAFm-boG8H8RSrd36XWM-99U7sj9ObYu_hzC0",
+      "url": "packs/xizong-v2.3.2.xzp",
+      "iv": "F1V_nciBOTjbKnZU",
+      "tag": "SaGqA37DOC9BeaxJO7J85g",
+      "sha256": "Y2sEXHpWO_HK0VdK_JUUkucbqMYeDwDoK2niXqygC5k",
       "bytes": 46198096
     }
   },
-  "signature": "uDzXs56CxIQTEdKUYLWAS1CnJqCQmnRQbC9NwurbEfRSyainNpM7dXPKBi6eLdU6dcA_9slPFIF8zcDG9kCPCw"
+  "signature": "q8vA-sp3v15BKQsr37VADYmP7TfzVDP7ZgPfStjVFjQcueMmq2r40DbojUYpUs053cII2VJ2qKdNH37gMjR8BA"
 }
