@@ -1,20 +1,20 @@
 {
   "payload": {
     "product": "西综碎片复习系统",
-    "version": "2.3.2",
-    "publishedAt": "2026-12-01T12:26:37.294Z",
+    "version": "2.3.3",
+    "publishedAt": "2026-12-14T05:46:17.482Z",
     "announcement": {
-      "id": "2.3.2-在线分享版已启用",
-      "title": "在线分享版已启用",
-      "message": "现在可以直接用分享链接在浏览器学习，进度仍保存在各自设备；版本更新和公告会自动同步。"
+      "id": "2.3.3-手机贴图兼容修复与公开发货版",
+      "title": "手机贴图兼容修复与公开发货版",
+      "message": "全部原页贴图已改为手机兼容的 WebP；新增任何人拿到链接即可使用的公开发货页面。"
     },
     "pack": {
-      "url": "packs/xizong-v2.3.2.xzp",
-      "iv": "F1V_nciBOTjbKnZU",
-      "tag": "SaGqA37DOC9BeaxJO7J85g",
-      "sha256": "Y2sEXHpWO_HK0VdK_JUUkucbqMYeDwDoK2niXqygC5k",
-      "bytes": 46198096
+      "url": "packs/xizong-v2.3.3.xzp",
+      "iv": "FR6zI0nVdR9Mu-yd",
+      "tag": "UA3gjWLPP8-VqoK7_Au70g",
+      "sha256": "CYUi6nAqSZeMqwUAl6jnCb_1gZiEmHvN8Am6Vqzptp8",
+      "bytes": 68521006
     }
   },
-  "signature": "q8vA-sp3v15BKQsr37VADYmP7TfzVDP7ZgPfStjVFjQcueMmq2r40DbojUYpUs053cII2VJ2qKdNH37gMjR8BA"
+  "signature": "uV1zLbCUnrqiwICmYBNlFmUKMywpI_VngAzsbt4_gZfWOel1ZeL39YkmW7a48j-nBz1GriKHdflFBvh1AhaTDg"
 }
